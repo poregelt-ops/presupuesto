@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Interactiva: Presupuesto Empresarial</title>
+    <style>
+        :root {
+            --primary-color: #003366; /* Azul institucional */
+            --secondary-color: #f4f7f6;
+            --accent-color: #008080;
+            --text-color: #333;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--secondary-color);
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        header {
+            text-align: center;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        h1 { color: var(--primary-color); margin-bottom: 5px; }
+        h2 { color: var(--accent-color); border-bottom: 2px solid #eee; padding-bottom: 5px; margin-top: 30px; }
+        h3 { color: var(--primary-color); }
+        .subtitle { font-size: 1.1em; color: #666; font-weight: bold; }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td { border: 1px solid #ddd; }
+        th, td { padding: 12px; text-align: left; }
+        th { background-color: var(--primary-color); color: white; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+
+        .highlight-box {
+            background-color: #e6f2ff;
+            border-left: 5px solid var(--primary-color);
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 5px 5px 0;
+        }
+
+        /* Interactive Form Styles */
+        .interactive-section {
+            background-color: #fffde7;
+            border: 2px dashed #fbc02d;
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .form-group label { font-weight: bold; width: 60%; }
+        .form-group input {
+            width: 35%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+        .form-group input[readonly] {
+            background-color: #e0e0e0;
+            font-weight: bold;
+        }
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1em;
+            resize: vertical;
+        }
+        
+        .btn-print {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px;
+            text-decoration: none;
+            font-size: 1.2em;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: background 0.3s;
+        }
+        .btn-print:hover { background-color: #002244; }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #777;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+        }
+
+        @media print {
+            body { background: white; padding: 0; }
+            .container { box-shadow: none; border: none; padding: 0; max-width: 100%; }
+            .btn-print { display: none; }
+            .interactive-section { border: 1px solid #000; background-color: transparent; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Guía Interactiva de Estudio</h1>
+        <div class="subtitle">Elaboración de un Presupuesto Empresarial</div>
+        <p><strong>Grado:</strong> 5to. Bachillerato | <strong>Asignatura:</strong> Administración</p>
+        <p><strong>Institución:</strong> Colegio Montano Cortijo – EducaGuate Virtual</p>
+    </header>
+
+    <div class="highlight-box">
+        <strong>Objetivo de la guía:</strong> Comprender qué es un presupuesto, su importancia en la administración y aprender a elaborarlo paso a paso mediante ejemplos prácticos.
+    </div>
+
+    <h2>1. ¿Qué es un presupuesto?</h2>
+    <p>Un presupuesto es un plan financiero que estima los ingresos y gastos de una empresa durante un período determinado. Permite organizar recursos, controlar gastos y tomar decisiones informadas.</p>
+    <p><strong>Ejemplo:</strong> Una empresa de repostería desea saber cuánto dinero necesita para producir y vender pasteles durante un mes. El presupuesto le ayudará a calcular costos, ingresos esperados y ganancias.</p>
+
+    <h2>2. Tipos de presupuestos</h2>
+    <table>
+        <tr>
+            <th>Tipo</th>
+            <th>Descripción</th>
+            <th>Ejemplo</th>
+        </tr>
+        <tr>
+            <td>Presupuesto de ingresos</td>
+            <td>Proyecta cuánto dinero entrará.</td>
+            <td>Ventas estimadas de Q10,000.</td>
+        </tr>
+        <tr>
+            <td>Presupuesto de egresos</td>
+            <td>Calcula los gastos necesarios.</td>
+            <td>Compra de ingredientes por Q4,000.</td>
+        </tr>
+        <tr>
+            <td>Presupuesto operativo</td>
+            <td>Incluye ingresos y gastos del funcionamiento diario.</td>
+            <td>Pago de salarios, servicios, materiales.</td>
+        </tr>
+        <tr>
+            <td>Presupuesto financiero</td>
+            <td>Muestra entradas y salidas de efectivo.</td>
+            <td>Préstamos, inversiones, pagos de deudas.</td>
+        </tr>
+    </table>
+
+    <h2>3. Pasos para elaborar un presupuesto</h2>
+    <h3>Paso 1. Definir el período</h3>
+    <p>Determinar el tiempo que cubrirá el presupuesto (mensual, trimestral, anual). <em>Ejemplo: Presupuesto mensual de julio.</em></p>
+
+    <h3>Paso 2. Estimar ingresos</h3>
+    <p>Registrar todas las fuentes de ingreso esperadas. <em>Ejemplo: Venta de pasteles (Q8,000) + Venta de galletas (Q2,000) = Total ingresos: Q10,000.</em></p>
+
+    <h3>Paso 3. Identificar gastos fijos y variables</h3>
+    <ul>
+        <li><strong>Gastos fijos:</strong> No cambian mes a mes (alquiler, salarios).</li>
+        <li><strong>Gastos variables:</strong> Cambian según la producción (materia prima, energía).</li>
+    </ul>
+
+    <h3>Paso 4. Calcular utilidad esperada</h3>
+    <p><strong>Fórmula: Utilidad = Ingresos – Gastos</strong></p>
+    <p><em>Ejemplo: Q10,000 – Q6,800 = Q3,200 de utilidad esperada.</em></p>
+
+    <h3>Paso 5. Analizar resultados</h3>
+    <p>Si la utilidad es positiva, el negocio es rentable. Si es negativa, se deben reducir gastos o aumentar ingresos.</p>
+
+    <h2>4. Recomendaciones para elaborar un buen presupuesto</h2>
+    <ul>
+        <li>Usar datos reales o estimaciones basadas en experiencias previas.</li>
+        <li>Revisar y actualizar el presupuesto cada mes.</li>
+        <li>Registrar todos los movimientos financieros.</li>
+        <li>Comparar lo presupuestado con lo realmente gastado.</li>
+    </ul>
+
+    <!-- SECCIÓN INTERACTIVA -->
+    <div class="interactive-section">
+        <h2>6. Actividad interactiva</h2>
+        <p><strong>Instrucciones:</strong> Completa los campos con los datos de un negocio propio o inventado. El sistema calculará automáticamente los totales. Luego, responde la pregunta de reflexión.</p>
+        
+        <form id="presupuestoForm">
+            <div class="form-group">
+                <label for="ingresos">Ingresos esperados (Q):</label>
+                <input type="number" id="ingresos" placeholder="0.00" oninput="calcularPresupuesto()">
+            </div>
+            <div class="form-group">
+                <label for="gastosFijos">Gastos fijos (Q):</label>
+                <input type="number" id="gastosFijos" placeholder="0.00" oninput="calcularPresupuesto()">
+            </div>
+            <div class="form-group">
+                <label for="gastosVariables">Gastos variables (Q):</label>
+                <input type="number" id="gastosVariables" placeholder="0.00" oninput="calcularPresupuesto()">
+            </div>
+            <hr>
+            <div class="form-group">
+                <label for="totalGastos">Total gastos (Q):</label>
+                <input type="number" id="totalGastos" placeholder="0.00" readonly>
+            </div>
+            <div class="form-group">
+                <label for="utilidad">Utilidad esperada (Ingresos – Gastos) (Q):</label>
+                <input type="number" id="utilidad" placeholder="0.00" readonly>
+            </div>
+
+            <div style="margin-top: 20px;">
+                <label for="reflexion"><strong>Pregunta de reflexión:</strong><br>¿Qué decisiones administrativas se pueden tomar a partir de este presupuesto?</label><br>
+                <textarea id="reflexion" rows="4" placeholder="Escribe tu análisis aquí..."></textarea>
+            </div>
+        </form>
+    </div>
+
+    <h2>7. Evaluación y Envío</h2>
+    <p><strong>Criterios de evaluación:</strong> Identifica correctamente ingresos y gastos, aplica la fórmula de utilidad, presenta el presupuesto de forma ordenada y propone mejoras basadas en el análisis.</p>
+    
+    <div class="highlight-box">
+        <strong>8. Guardar y enviar:</strong>
+        <ol>
+            <li>Verifica que todos los campos y tu reflexión estén llenos.</li>
+            <li>Haz clic en el botón "Guardar como PDF" (o presiona Ctrl+P / Cmd+P y selecciona "Guardar como PDF").</li>
+            <li>Sube el documento completado a Canvas en la sección <em>Tarea: Presupuesto Empresarial</em>.</li>
+        </ol>
+    </div>
+
+    <button type="button" class="btn-print" onclick="window.print()">Guardar como PDF para entregar</button>
+
+    <div class="footer">
+        <strong>Colegio Montano Cortijo – EducaGuate Virtual</strong><br>
+        Valores institucionales: Responsabilidad • Honestidad • Respeto • Tolerancia • Trabajo en equipo • Solidaridad • Calidad
+    </div>
+</div>
+
+<script>
+    function calcularPresupuesto() {
+        // Obtener valores, si están vacíos asignar 0
+        const ingresos = parseFloat(document.getElementById('ingresos').value) || 0;
+        const gastosFijos = parseFloat(document.getElementById('gastosFijos').value) || 0;
+        const gastosVariables = parseFloat(document.getElementById('gastosVariables').value) || 0;
+
+        // Calcular total de gastos
+        const totalGastos = gastosFijos + gastosVariables;
+        
+        // Calcular utilidad
+        const utilidad = ingresos - totalGastos;
+
+        // Mostrar resultados con 2 decimales
+        document.getElementById('totalGastos').value = totalGastos.toFixed(2);
+        const campoUtilidad = document.getElementById('utilidad');
+        campoUtilidad.value = utilidad.toFixed(2);
+
+        // Cambiar color de la utilidad dependiendo de si es ganancia o pérdida
+        if (utilidad < 0) {
+            campoUtilidad.style.color = "red";
+        } else if (utilidad > 0) {
+            campoUtilidad.style.color = "green";
+        } else {
+            campoUtilidad.style.color = "black";
+        }
+    }
+</script>
+
+</body>
+</html>
